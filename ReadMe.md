@@ -1,4 +1,4 @@
- <!-- PROFILE README — medragneel -->
+# <!-- PROFILE README — medragneel -->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=B026FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Mohamed+%7C+MedMh+%F0%9F%91%8B;Full-Stack+Developer;Graphic+Designer;Code+%2B+Design+%3D+My+Craft" alt="Typing introduction" />
@@ -29,7 +29,7 @@
 
 ---
 
-## `01 // WHOAMI`
+## 01 — [ ABOUT ME ]
 
 ```console
 ┌──(medmh㉿archlinux)-[~]
@@ -62,9 +62,9 @@ My work combines full-stack web development, interface design, brand identity an
 
 ---
 
-##`02 // TECH_STACK`
+## 02 — [ TECH STACK ]
 
-###`// WEB_DEVELOPMENT`
+### [ WEB DEVELOPMENT ]
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
@@ -76,7 +76,7 @@ My work combines full-stack web development, interface design, brand identity an
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 </p>
 
-### `// BACKEND_AND_AUTOMATION`
+### [ BACKEND & AUTOMATION ]
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -86,7 +86,7 @@ My work combines full-stack web development, interface design, brand identity an
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black"/>
 </p>
 
-### `// DESIGN_AND_CREATIVE`
+### [ DESIGN & CREATIVE TOOLS ]
 
 <p>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
@@ -95,7 +95,7 @@ My work combines full-stack web development, interface design, brand identity an
   <img src="https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white"/>
 </p>
 
-### `// TOOLS_AND_ENVIRONMENT`
+### [ DEVELOPMENT ENVIRONMENT ]
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
@@ -108,7 +108,7 @@ My work combines full-stack web development, interface design, brand identity an
 
 ---
 
-## `03 // SELECTED_PROJECTS`
+## 03 — [ FEATURED PROJECTS ]
 
 A selection of projects spanning web applications, e-commerce, developer tools and creative experiments.
 
@@ -131,7 +131,7 @@ A selection of projects spanning web applications, e-commerce, developer tools a
 
 ---
 
-## `04 // DESIGN_PORTFOLIO`
+## 04 — [ CREATIVE WORK ]
 
 Code is only one side of the process.
 
@@ -152,7 +152,7 @@ I also work on visual identities, logos, digital graphics, web interfaces and cr
 
 ---
 
-## `05 // THE_JOURNEY`
+## 05 — [ MY JOURNEY ]
 
 ```text
 2018 ── HTML & CSS
@@ -189,7 +189,7 @@ I also work on visual identities, logos, digital graphics, web interfaces and cr
 
 ---
 
-## `06 // CURRENTLY_BUILDING`
+## 06 — [ CURRENTLY BUILDING ]
 
 - Developing full-stack web applications and exploring better software architecture.
 - Creating digital experiences that combine functionality and visual identity.
@@ -198,7 +198,7 @@ I also work on visual identities, logos, digital graphics, web interfaces and cr
 
 ---
 
-## `07 // GITHUB_STATS`
+## 07 — [ GITHUB ANALYTICS ]
 
 <p align="center">
   <a href="https://github.com/medragneel">
@@ -224,7 +224,7 @@ I also work on visual identities, logos, digital graphics, web interfaces and cr
 
 ---
 
-## `08 // LETS_CONNECT`
+## 08 — [ LET'S CONNECT ]
 
 Have an interesting idea, a project to build, or a design challenge?
 
@@ -262,4 +262,3 @@ I'm always open to meaningful collaborations and creative projects.
 <p align="center">
   <sub>Designed & built by <a href="https://medmh.netlify.app/">MedMh</a> · 2026</sub>
 </p>
-
