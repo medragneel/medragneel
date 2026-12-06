@@ -1,149 +1,265 @@
-<!---->
+ <!-- PROFILE README — medragneel -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Hi!+I'm+medragneel+%F0%9F%91%8B" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=B026FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Mohamed+%7C+MedMh+%F0%9F%91%8B;Full-Stack+Developer;Graphic+Designer;Code+%2B+Design+%3D+My+Craft" alt="Typing introduction" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/medragneel?tab=followers"><img src="https://img.shields.io/github/followers/medragneel?color=B026FF&label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=black" alt="GitHub followers" /></a>
-  <a href="https://medmh.netlify.app/"><img src="https://img.shields.io/badge/WEBSITE-medmh.netlify.app-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website: yoursite.dev" /></a>
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-FF2E97?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status: building" />
+  <a href="https://github.com/medragneel?tab=followers">
+    <img src="https://img.shields.io/github/followers/medragneel?color=B026FF&label=FOLLOWERS&style=for-the-badge&logo=github" alt="Followers"/>
+  </a>
+  <a href="https://medmh.netlify.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-medmh.netlify.app-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/medragneel?tab=repositories">
+    <img src="https://img.shields.io/badge/STATUS-BUILDING-FF2E97?style=for-the-badge&logo=statuspage" alt="Building"/>
+  </a>
 </p>
 
-> <em>✏️ A one-line intro about you.</em>
+<p align="center">
+  <em>Building digital experiences from the first line of code to the final visual detail.</em>
+</p>
+
+<p align="center">
+  <a href="https://medmh.netlify.app/">Portfolio</a> ·
+  <a href="https://github.com/medragneel">GitHub</a> ·
+  <a href="https://www.instagram.com/26.mh_studio/">Instagram</a> ·
+  <a href="mailto:medmystgon@gmail.com">Contact</a>
+</p>
 
 ---
 
-## `01 // ABOUT`
+## `01 // WHOAMI`
 
 ```console
-┌──(kaos㉿termux)-[~]
+┌──(medmh㉿archlinux)-[~]
 └─$ whoami
-medmh  ·  medragneel
 
-┌──(kaos㉿termux)-[~]
-└─$ cat stack
-build : Android apps · Kotlin + Jetpack Compose
-theme : KDE Plasma · QML · Aero and Vista
-shell : Zsh + Zinit + Termux, no root
-rule  : ship it, then polish it
+Mohamed · MedMh
 
-┌──(kaos㉿termux)-[~]
-└─$ uptime
-up since 2024 · 72 public repos
+┌──(medmh㉿archlinux)-[~]
+└─$ cat about.txt
+
+ROLE     : Full-Stack Developer & Graphic Designer
+BASED    : Algeria 🇩🇿
+STARTED  : 2018
+FOCUS    : Web Development · Creative Design
+MINDSET  : Build it. Design it. Ship it.
+
+┌──(medmh㉿archlinux)-[~]
+└─$ cat philosophy.txt
+
+I don't just build websites and hand them off
+to a designer.
+
+I build the product, shape its identity,
+and bring the entire experience together.
 ```
+
+I'm Mohamed, a self-taught developer and designer. Since 2018, I've been exploring the intersection of technology and creativity.
+
+My work combines full-stack web development, interface design, brand identity and visual storytelling. I enjoy turning ideas into functional digital products with a strong visual identity.
 
 ---
 
 ## `02 // TECH_STACK`
 
-### `// ANDROID_MOBILE`
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-B026FF?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-FF2E97?style=for-the-badge&logo=flutter&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-00E5FF?style=for-the-badge&logo=dart&logoColor=black)
-![Material 3](https://img.shields.io/badge/Material%203-B026FF?style=for-the-badge&logo=materialdesign&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-00E5FF?style=for-the-badge&logo=gradle&logoColor=black)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
+### `// WEB_DEVELOPMENT`
 
-### `// LANGUAGES`
-![Kotlin](https://img.shields.io/badge/Kotlin-B026FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![QML](https://img.shields.io/badge/QML-00E5FF?style=for-the-badge&logo=qt&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-FF2E97?style=for-the-badge&logo=cplusplus&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-7C3AED?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00E5FF?style=for-the-badge&logo=go&logoColor=black)
-![Python](https://img.shields.io/badge/Python-B026FF?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-A855F7?style=for-the-badge&logo=typescript&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-00E5FF?style=for-the-badge&logo=lua&logoColor=black)
-![Shell](https://img.shields.io/badge/Shell-FF2E97?style=for-the-badge&logo=gnubash&logoColor=black)
-![Zsh](https://img.shields.io/badge/Zsh-B026FF?style=for-the-badge&logo=zsh&logoColor=white)
-![Git](https://img.shields.io/badge/Git-FF2E97?style=for-the-badge&logo=git&logoColor=black)
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+</p>
 
-### `// TOOLS_PLATFORMS`
-![Neovim](https://img.shields.io/badge/Neovim-00E5FF?style=for-the-badge&logo=neovim&logoColor=black)
-![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-B026FF?style=for-the-badge&logo=kde&logoColor=white)
-![Termux](https://img.shields.io/badge/Termux-7C3AED?style=for-the-badge&logo=android&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-00E5FF?style=for-the-badge&logo=linux&logoColor=black)
-![CMake](https://img.shields.io/badge/CMake-FF2E97?style=for-the-badge&logo=cmake&logoColor=black)
-![Qt](https://img.shields.io/badge/Qt-B026FF?style=for-the-badge&logo=qt&logoColor=white)
+### `// BACKEND_AND_AUTOMATION`
 
----
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_API-7952B3?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black"/>
+</p>
 
-## `03 // FEATURED_PROJECTS`
+### `// DESIGN_AND_CREATIVE`
 
-| # | Project | What it does | Stack | Stars |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | **[flutter-for-termux](https://github.com/medragneel?tab=repositories)** | Run Flutter on Termux, stable channel · fork of [yamsergey/yamsergey.termux.flutter](https://github.com/yamsergey/yamsergey.termux.flutter), builds Flutter 3.50.1 | Python | <!----> |
-| 2 | **[androidstudio-for-termux](https://github.com/medragneel?tab=repositories)** | Android Studio tooling that runs on-device in Termux | Shell | <!----> |
-| 3 | **[SetEditPlus](https://github.com/medragneel?tab=repositories)** | Buildable SetEdit · fork of [kerneldroid/SetEditPlus](https://github.com/kerneldroid/SetEditPlus), 3 commits ahead | Kotlin | <!----> |
-| 4 | **[OmniRoute](https://github.com/medragneel?tab=repositories)** | Free AI gateway: one endpoint, MCP and A2A · fork of [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute), 5 commits ahead, now far behind upstream | TypeScript | <!----> |
-| 5 | **[VidSync](https://github.com/medragneel?tab=repositories)** | Download video from a link · fork of [itsvks19/VidSync](https://github.com/itsvks19/VidSync), 3 commits ahead | Kotlin | <!----> |
-| 6 | **[pdx-bus-tracker](https://github.com/medragneel?tab=repositories)** | TriMet arrivals for Android | Kotlin | <!----> |
-| 7 | **[ghost-rain](https://github.com/medragneel?tab=repositories)** | Matrix rain wallpaper with a system HUD | Kotlin | <!----> |
-| 8 | **[termux-adb](https://github.com/medragneel?tab=repositories)** | ADB and Fastboot in Termux, no root · fork of [rianprei/termux-adb](https://github.com/rianprei/termux-adb), 8 commits ahead | Shell | <!----> |
-| 9 | **[termux-aerotheme-plasma](https://github.com/medragneel?tab=repositories)** | Windows 7 Aero for KDE Plasma 6, running natively on Android | QML | <!----> |
+<p>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=black"/>
+  <img src="https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white"/>
+</p>
+
+### `// TOOLS_AND_ENVIRONMENT`
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Zsh-89E051?style=for-the-badge&logo=zsh&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
 ---
 
-## `04 // CURRENTLY_WORKING_ON`
+## `03 // SELECTED_PROJECTS`
 
-<!-- WORKING_ON:START -->
-- <em>✏️ What you built and why it matters.</em>
-- <em>✏️ What you built and why it matters.</em>
-- <em>✏️ What you built and why it matters.</em>
-- <em>✏️ What you built and why it matters.</em>
-- <em>✏️ What you built and why it matters.</em>
-<!-- WORKING_ON:END -->
-<sub><em>✏️ What you built and why it matters.</em></sub>
+A selection of projects spanning web applications, e-commerce, developer tools and creative experiments.
 
----
-
-## `05 // STATS`
+| Project | Description | Technology | Preview |
+|:---|:---|:---:|:---:|
+| **Spherix** | Custom Shopify theme | JavaScript · Liquid | [Live ↗](https://spherix-theme.myshopify.com) |
+| **Explorea.dz** | Virtual travel agency | Next.js · Supabase | [Live ↗](https://explorea-dz.vercel.app) |
+| **Svelty** | Streaming platform with browsing, search and watch views | SvelteKit | [Live ↗](https://svelty-six.vercel.app) |
+| **Kaizen Shop** | E-commerce storefront with catalog, cart and checkout | React | [Live ↗](https://kaizen-shop.onrender.com) |
+| **Pixe** | CLI client for Pixela to track habits and graphs | Python | [Repository ↗](https://github.com/medragneel) |
+| **Birthday Cake** | Animated birthday experience built with SVG | GSAP · HTML · CSS | [Live ↗](https://medmhb.netlify.app) |
+| **pmTimer** | Minimal Pomodoro timer | JavaScript | [Live ↗](https://pmtimer.netlify.app) |
+| **ECS** | Lightweight cell counter | Vanilla JavaScript | [Live ↗](https://mobile-ecs.netlify.app) |
 
 <p align="center">
-  <a href="https://github.com/medragneel">
-    <img src="https://github-stats-extended.vercel.app/api?username=medragneel&show_icons=true&theme=default&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="medragneel's GitHub stats" width="48%" />
-    <img src="https://github-stats-extended.vercel.app/api?username=medragneel&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="medragneel's GitHub stats" width="48%" />
-  </a>
-  <a href="https://github.com/medragneel">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=medragneel&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=A855F7&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="Top Languages" width="48%" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=medragneel&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=A855F7&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="Top Languages" width="48%" />
+  <a href="https://github.com/medragneel?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-B026FF?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
+---
+
+## `04 // DESIGN_PORTFOLIO`
+
+Code is only one side of the process.
+
+I also work on visual identities, logos, digital graphics, web interfaces and creative direction.
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=medragneel&hide_border=true&background=ffffff&ring=B026FF&fire=FF2E97&currStreakNum=7C3AED&currStreakLabel=A855F7&sideNums=24292f&sideLabels=A855F7&dates=57606a#gh-light-mode-only" alt="GitHub Streak" width="97%" />
-  <img src="https://streak-stats.demolab.com/?user=medragneel&hide_border=true&background=0D1117&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=A855F7&sideNums=c9d1d9&sideLabels=A855F7&dates=8b949e#gh-dark-mode-only" alt="GitHub Streak" width="97%" />
+  <a href="https://medmh.netlify.app/">
+    <img src="https://img.shields.io/badge/VIEW_DESIGN_WORK-FF2E97?style=for-the-badge&logo=figma&logoColor=white"/>
+  </a>
+</p>
+
+**Creative focus:**
+- Brand identity and logo design
+- Graphic design and visual communication
+- UI/UX and web interface design
+- Packaging and promotional visuals
+- Digital content and creative direction
+
+---
+
+## `05 // THE_JOURNEY`
+
+```text
+2018 ── HTML & CSS
+        First lines of code.
+
+2019 ── JavaScript
+        Making things interactive.
+
+2020 ── Python
+        Scripts and automation.
+
+2021 ── Flask & Node.js
+        Backends and APIs.
+
+2021 ── Golang
+        Exploring systems programming.
+
+2022 ── React
+        Component-based development.
+
+2023 ── Figma
+        Design becomes part of the process.
+
+2024 ── Full-Stack + Creative Direction
+        Code and visuals, one workflow.
+
+2025 ── Adobe Creative Suite
+        Brand identities and packaging.
+
+2026 ── Developer & Designer
+        Building digital products and
+        creating visual experiences.
+```
+
+---
+
+## `06 // CURRENTLY_BUILDING`
+
+- Developing full-stack web applications and exploring better software architecture.
+- Creating digital experiences that combine functionality and visual identity.
+- Exploring creative workflows, motion and AI-assisted visual production.
+- Improving my skills in backend engineering, UI/UX and brand design.
+
+---
+
+## `07 // GITHUB_STATS`
+
+<p align="center">
+  <a href="https://github.com/medragneel">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=medragneel&show_icons=true&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="GitHub stats"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=medragneel&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&title_color=A855F7&icon_color=FF2E97&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="GitHub stats dark"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=medragneel&theme=default#gh-light-mode-only" alt="Contribution and language summary" width="97%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=medragneel&theme=github_dark#gh-dark-mode-only" alt="Contribution and language summary" width="97%" />
+  <a href="https://github.com/medragneel">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medragneel&layout=compact&hide_border=true&langs_count=8&title_color=A855F7&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="Top languages"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medragneel&layout=compact&hide_border=true&langs_count=8&theme=github_dark&title_color=A855F7&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="Top languages dark"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=medragneel&theme=default#gh-light-mode-only" alt="Repositories per language" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=medragneel&theme=github_dark#gh-dark-mode-only" alt="Repositories per language" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=medragneel&theme=default&utcOffset=-8#gh-light-mode-only" alt="Productive time of day" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=medragneel&theme=github_dark&utcOffset=-8#gh-dark-mode-only" alt="Productive time of day" width="48%" />
+  <img width="95%" src="https://streak-stats.demolab.com/?user=medragneel&hide_border=true&background=0D1117&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=A855F7&sideNums=c9d1d9&sideLabels=A855F7&dates=8b949e" alt="GitHub contribution streak"/>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=medragneel&theme=github_dark" alt="GitHub profile summary"/>
 </p>
 
 ---
 
-## `06 // CONTRIBUTIONS`
+## `08 // LETS_CONNECT`
+
+Have an interesting idea, a project to build, or a design challenge?
+
+I'm always open to meaningful collaborations and creative projects.
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=medragneel"><img src="https://www.gitskins.com/api/section/heatmap?username=medragneel&theme=github-dark&mode=dark" alt="Contribution snake animation (dark)" width="100%" /></a>
-  <img src="https://www.gitskins.com/api/section/heatmap?username=medragneel&theme=github-dark&mode=dark" alt="Contribution snake animation (light)" width="100%" />
+  <a href="https://medmh.netlify.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-B026FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="mailto:medmystgon@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-FF2E97?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/medragneel">
+    <img src="https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+  </a>
+  <a href="https://www.instagram.com/26.mh_studio/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-7C3AED?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
 </p>
 
-<p align="center"><sub><em>✏️ Say this in your own words.</em> <!----></sub></p>
+<p align="center">
+  <em>Different disciplines. One creative process.</em>
+</p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,50:7C3AED,100:0D1117&height=120&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,50:7C3AED,100:0D1117&height=120&section=footer" width="100%" alt="Footer"/>
 </p>
 
-<p align="center"><sub><code>while (!done) { build(); }</code></sub></p>
+<p align="center">
+  <code>while (!done) { build(); design(); repeat(); }</code>
+</p>
 
-<p align="center"><sub>medmh · <a href="https://www.gitskins.com/readme-generator?template=community-cyberpunk-purple-mlgp">Cyberpunk purple</a> template by <a href="https://www.gitskins.com/creators/GeneralKaos666">@GeneralKaos666</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=medragneel">GitSkins</a></sub></p>
+<p align="center">
+  <sub>Designed & built by <a href="https://medmh.netlify.app/">MedMh</a> · 2026</sub>
+</p>
+
